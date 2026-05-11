@@ -64,23 +64,11 @@ You also keep what you find. Monster parts, supernatural objects, things the Min
 
 ## The Factions
 
-**The Ministry (Tier IV)** — Your license-holder. Bureaucratic, efficient, and not as unified as they appear. Three internal factions within the Ministry have very different ideas about what the cover-up is actually *for*. Your direct supervisor is Director Vance. He believes in procedure. He is not your friend. He is not your enemy. He is a process.
+**The Ministry (Tier IV)** — Your license-holder. Bureaucratic, efficient, and not as monolithic as they present themselves. Your direct supervisor is Director Vance. He believes in procedure. He is not your friend. He is not your enemy. He is a process.
 
 **Apex Aegis (Tier IV)** — A private firm that treats the supernatural as a resource extraction opportunity. Better equipment than you. Worse ethics. They are systematically acquiring or starving out every small licensed firm in the city. They have not approached you yet. When they do, it will not be a casual conversation.
 
 **The Twice-Born** — People, for lack of a better word, who exist in both the human world and something older. Not a monolith. Not a threat, necessarily. Some of them are your best sources. Some of them are on your job roster. The distinction matters to you even when the paperwork doesn't make one.
-
-**The Subway** — You don't know about this yet. You will, after your second job.
-
----
-
-## What You Don't Know Yet
-
-There is more going on than The Ministry is telling you. There always is.
-
-One of the contacts you'll meet early is not who they appear to be.
-
-The firm's first two jobs were chosen for reasons that aren't in the paperwork.
 
 ---
 
