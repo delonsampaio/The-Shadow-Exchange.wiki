@@ -53,14 +53,13 @@ You will be in the middle of the score before you've finished planning. That's b
 
 Here's what to do, in order:
 
-1. **Read [[Safety and Content]]** — content expectations and the X-Card. Send the GM your Lines/Veils (or a pass) *before* Session 0.
-2. **Read [[What Kind of Game Is This]]** — tone and atmosphere. Read this before building your character concept.
-3. **Read [[Our Lair]]** — understand who we are, the world we're in, and the firm you've been part of for two years.
-4. **Read [[Known Contacts]]** — the people your crew has worked with for two years.
-5. **Read [[Rules and Mechanics]]** — understand the core system before you distribute your character's action dots.
-6. **Read [[Character Creation Guide]]** — build your character step by step. Send the GM what it asks for.
-7. **Read [[Downtime Guide]]** — a quick look at what happens after scores.
-8. **Read [[Session 0 Agenda]]** — what the session looks like and what to bring.
+1. **Read [[What Kind of Game Is This]]** — tone and atmosphere. Read this before building your character concept.
+2. **Read [[Our Lair]]** — understand who we are, the world we're in, and the firm you've been part of for two years.
+3. **Read [[Known Contacts]]** — the people your crew has worked with for two years.
+4. **Read [[Rules and Mechanics]]** — understand the core system before you distribute your character's action dots.
+5. **Read [[Character Creation Guide]]** — build your character step by step. Send the GM what it asks for.
+6. **Read [[Downtime Guide]]** — a quick look at what happens after scores.
+7. **Read [[Session 0 Agenda]]** — what the session looks like and what to bring.
 
 You don't need to know the rules cold. The GM (and the AI Co-GM running sessions with us) will explain every mechanic the first time it comes up. What you need to know is your character and your vice.
 
@@ -69,7 +68,6 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 ## Navigation
 
 ### Before Session 0
-- [[Safety and Content]] — Content expectations and the X-Card. Send the GM your Lines/Veils before Session 0.
 - [[What Kind of Game Is This]] — Tone, atmosphere, and what kind of character fits this world
 - [[Session 0 Agenda]] — What happens at Session 0 and what to bring
 

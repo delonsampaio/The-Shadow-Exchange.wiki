@@ -1,6 +1,6 @@
 # Character Creation Guide
 
-Before this page, read [[Safety and Content]] (and send the GM your Lines/Veils), [[What Kind of Game Is This]], [[Our Lair]], and [[Rules and Mechanics]] — in that order. You need to know the tone and the 12 actions before you build your character.
+Before this page, read [[What Kind of Game Is This]], [[Our Lair]], and [[Rules and Mechanics]] — in that order. You need to know the tone and the 12 actions before you build your character.
 
 Build your character before Session 0. Send the GM what this guide asks for. We'll introduce everyone at the table and build the crew together.
 
