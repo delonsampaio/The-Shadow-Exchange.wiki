@@ -13,12 +13,12 @@ Read this before you arrive. Session 0 runs ~2.5 to 3 hours and has a specific s
 - Your answer to the one question you sent the GM
 
 **Have already read, in order:**
-1. [[Safety and Content]] — send the GM your Lines/Veils (or a pass) before the session
-2. [[What Kind of Game Is This]] — read before building your character concept
-3. [[Our Lair]] — understand where your characters live and work
-4. [[Rules and Mechanics]] — understand the 12 actions before distributing your dots
-5. [[Character Creation Guide]] — build your character
-6. [[Downtime Guide]] — quick look at what happens between scores
+0. [[Quick Start]] — **five minutes, start here if you've never played Blades**
+1. [[What Kind of Game Is This|What-Kind-of-Game]] — read before building your character concept
+2. [[Our Lair]] — understand where your characters live and work
+3. [[Rules and Mechanics]] — understand the 12 actions before distributing your dots
+4. [[Character Creation Guide]] — build your character
+5. [[Downtime Guide]] — quick look at what happens between scores
 
 If you haven't finished your sheet, come anyway. We can fill in gaps during Beat 2. But the Heirloom, Friend, and Rival are worth having before you walk in.
 
@@ -44,7 +44,7 @@ Each player introduces their character to the table, in character, briefly. The 
 
 After introductions, the GM will ask:
 
-> *"The crew has been working out of this building together for — how long? A few months? A year? How did that happen? Who found who?"*
+> *"You've worked in this building together for two years. How did that happen? Who found who? And — nobody remembers who signed the lease. What's the theory?"*
 
 This is a collaborative question. There is no wrong answer. You are establishing shared history that the fiction will treat as real.
 
@@ -76,6 +76,12 @@ The GM is listening. These will appear in play.
 
 ---
 
+### Beat 4b — The Trial Run (~10 min)
+
+Before anything real happens, the GM runs **one practice roll** with nothing at stake — you'll learn the dice, how Position and Effect work, and how Resistance feels, in a silly low-stakes moment involving a cat. **No one is graded. There's no wrong move.**
+
+---
+
 ### Beat 5 — Closing Montage (~10–15 min)
 
 The session ends with atmosphere, not mechanics. The GM will give a short read-aloud and then ask each player one closing question. These are not trick questions. They are the GM asking what each player actually wants from the campaign.
@@ -103,3 +109,5 @@ At the end of Session 0, you will have:
 - **Session 0 has no score.** No heist, no engagement roll, no Heat. Tonight is setup.
 - **You will not learn the full rules tonight.** The rules reveal themselves through play. Bring what you know and trust the GM to handle the rest.
 - The GM will have printed reference cards at the table. Bring your sheet; everything else is provided.
+- **The TV** shows scene images, documents your characters are holding, and public clocks. **Anything on it is something your character can see.** (Secrets never go on the TV.)
+- **Bring your sense of humor.** This campaign is dread *and* laughs — see [[What Kind of Game Is This|What-Kind-of-Game]].

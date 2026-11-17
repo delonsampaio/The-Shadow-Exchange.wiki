@@ -1,6 +1,6 @@
 # Character Creation Guide
 
-Before this page, read [[What Kind of Game Is This]], [[Our Lair]], and [[Rules and Mechanics]] — in that order. You need to know the tone and the 12 actions before you build your character.
+Before this page, read [[Quick Start]] (5 minutes), then [[What Kind of Game Is This|What-Kind-of-Game]] and [[Our Lair]]. [[Rules and Mechanics]] is the longer reference for the 12 actions — skim it when you're choosing dots. You need to know the tone and the 12 actions before you build your character.
 
 Build your character before Session 0. Send the GM what this guide asks for. We'll introduce everyone at the table and build the crew together.
 
@@ -49,10 +49,10 @@ If you're not sure what to pick, ask the GM. He knows what the rest of the table
 You have three **attributes** (Insight, Prowess, Resolve), each containing four **actions** — twelve total. Your dots in each action determine how many dice you roll.
 
 **Distribution:**
-- Start with the dots your playbook assigns (one starting action at rating 1).
-- Distribute **7 more dots** across any actions you choose.
+- Start with the **starting dots printed on your playbook sheet** (about 3).
+- Then distribute **4 more dots** across any actions you choose.
 - **Maximum of 2 dots in any single action at character creation.**
-- Make sure at least one dot goes in each attribute.
+- *Advice:* spread so each attribute (Insight / Prowess / Resolve) has at least one dot.
 
 **Practical advice for ex-D&D players:**
 

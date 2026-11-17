@@ -1,6 +1,6 @@
 # Rules & Mechanics
 
-*Read this before distributing your action dots during character creation. You need to know what each action does before you decide where to put your points.*
+*New to Blades? Read [[Quick Start]] first — this page is the longer reference. Read it before distributing your action dots during character creation: you need to know what each action does before you decide where to put your points.*
 
 ---
 
@@ -68,7 +68,7 @@ Distribute your dots knowing what each action covers:
 
 **Command** — compel swift obedience. Intimidate, issue orders that get followed, lead under pressure, establish authority through presence. *This campaign: getting a Twice-Born to stop mid-episode without a fight, holding the crew together when something goes sideways.*
 
-**Consort** — socialize with friends and contacts. Build rapport, access resources or people through relationships, make connections through shared background. *This campaign: getting information out of a contact at the diner, building standing with a Subway vendor.*
+**Consort** — socialize with friends and contacts. Build rapport, access resources or people through relationships, make connections through shared background. *This campaign: getting information out of a contact at the diner, building standing with a market vendor.*
 
 **Sway** — influence with guile, charm, or argument. Lie convincingly, persuade, manipulate, argue someone into or out of a position using social pressure rather than relationship. *This campaign: talking past a Ministry inspector, convincing a witness they saw a gas leak.*
 

@@ -18,7 +18,7 @@ Here is the kind of moment this campaign is built to produce:
 
 Here is another:
 
-*You pull the Anchor Item from the target — a worn leather dog collar with a small silver tag that reads BISCUIT and a date from 1987. The target is neutralized. You file the paperwork. In the ledger, you write the collar's description. You write the date. You do not write what 1987 means about how long this has been going on.*
+*You pull the Anchor Item from the target — a silver locket worn smooth by someone's thumb, the photograph inside long since gone to a blur of faces. The target is neutralized. You file the paperwork. In the ledger, you write the collar's description. You write the date. You do not write what the date on the inside lid means about how long this has been going on.*
 
 And another:
 
@@ -29,9 +29,15 @@ And another:
 ## What it does not sound like
 
 - *"That was awesome."* (Not the wrong word — just the wrong register. We reach for *interesting* or *costly* before we reach for *cool.*)
-- Quips that dissolve tension at the wrong moment.
+- Quips that undercut a moment that deserves silence. (Everywhere else, jokes are welcome — see below.)
 - Monsters that are only threats. Every creature in this world has a history that the crew may never fully learn.
 - NPCs whose grief is loud. Tragedy in this campaign is buried. The wedding ring is mentioned once and not mentioned again; the player decides whether to pursue it.
+
+---
+
+## And yes — this game is funny
+
+Think *monster-of-the-week*: real dread, real heart, and then something absurd that you did not see coming. Expect banter, bad plans that go wrong in loud ways, a cat who is always asleep on the evidence, and an unreasonable amount of paperwork. The funny parts are *obviously* funny. The quiet parts are quiet. Laugh when it's funny; go still when it isn't. **Come in ready to make the table laugh** — your character's worst idea is a gift.
 
 ---
 
@@ -62,7 +68,7 @@ Take the cover-up seriously and your character will have the right relationship 
 
 ## What you are selling
 
-The Subway is a black market for supernatural goods. You are its suppliers. This is not morally neutral — some of what you sell has a name and a history, and the person who buys it has reasons you may not want to know.
+You keep what you find and sell it on a black market the Ministry doesn't know exists. This is not morally neutral — some of what you sell has a name and a history, and the person who buys it has reasons you may not want to know.
 
 The campaign does not ask you to resolve whether this is wrong. It asks you to do it and notice what you feel.
 

@@ -6,14 +6,14 @@ After every score, you enter Downtime. This is where characters breathe, recover
 
 ## The structure
 
-Each PC gets **two free Downtime Activities**. Additional activities cost 1 Coin each (or 2 Rep each, depending on what you're doing). Take them in whatever order makes sense for your character.
+Each PC gets **two free Downtime Activities**. Additional activities cost 1 Coin or 1 Rep each. Take them in whatever order makes sense for your character.
 
 ---
 
 ## The activities
 
 ### Indulge Vice
-Go to your Vice Purveyor and indulge your vice. Clear Stress equal to your highest die result (roll dice equal to your Purveyor's quality). 
+Go to your Vice Purveyor and indulge your vice. Clear Stress equal to your highest die result (roll dice equal to your **lowest** attribute rating). 
 
 If you clear more Stress than you currently have, you **overindulge** — your purveyor gets in trouble, you cause a scene, or you lose something. Pick what the trouble looks like. It's a roleplay moment, not a punishment.
 

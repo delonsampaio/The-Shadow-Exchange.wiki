@@ -16,7 +16,7 @@
 
 The tone is quiet dread and moral ambiguity, not action-movie heroics. The scariest thing in most scenes is a witness with a phone. Your clients are a government body that treats you as pest control. Your best leads come from a community of things the government is trying to exterminate.
 
-You will make hard choices. The job will cost something. That's where the story lives.
+You will make hard choices. The job will cost something. That's where the story lives — and between the hard choices, it is allowed to be very funny. Think monster-of-the-week: real dread, real heart, and a cat who is always asleep on the evidence.
 
 ---
 
@@ -53,7 +53,8 @@ You will be in the middle of the score before you've finished planning. That's b
 
 Here's what to do, in order:
 
-1. **Read [[What Kind of Game Is This]]** — tone and atmosphere. Read this before building your character concept.
+0. **New to Blades? Read [[Quick Start]] first** — five minutes. You don't need the long Rules page before Session 0.
+1. **Read [[What Kind of Game Is This|What-Kind-of-Game]]** — tone and atmosphere. Read this before building your character concept.
 2. **Read [[Our Lair]]** — understand who we are, the world we're in, and the firm you've been part of for two years.
 3. **Read [[Known Contacts]]** — the people your crew has worked with for two years.
 4. **Read [[Rules and Mechanics]]** — understand the core system before you distribute your character's action dots.
@@ -68,7 +69,8 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 ## Navigation
 
 ### Before Session 0
-- [[What Kind of Game Is This]] — Tone, atmosphere, and what kind of character fits this world
+- [[Quick Start]] — **start here** (5 minutes; no prior Blades knowledge needed)
+- [[What Kind of Game Is This|What-Kind-of-Game]] — Tone, atmosphere, and what kind of character fits this world
 - [[Session 0 Agenda]] — What happens at Session 0 and what to bring
 
 ### The World & the Crew
@@ -81,4 +83,5 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 - [[Downtime Guide]] — What happens between scores
 
 ### During the Campaign
+- [[Session Recaps]] — What the crew did, session by session
 - [[The Anchor Ledger]] — Updated after sessions: what we've taken, returned, or lost
