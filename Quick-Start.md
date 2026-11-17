@@ -39,7 +39,7 @@ Realize mid-job that you needed a key, a contact, or a disguise? You can say *"I
 *(0 dots = roll two dice and take the **lower**.)* **Bonus:** whenever you roll a **Desperate** action, you mark **1 XP** right away — daring is rewarded.
 
 ## Where to start
-1. Pick a **playbook** — the [[Character Creation Guide]] helps.
+1. Pick a **playbook** — the [[Character Creation Guide]] helps, and [[Official Resources|Official-Resources]] has the free sheets.
 2. Pick a **Vice**, a **Friend**, a **Rival**, and a **Cursed Heirloom**.
 3. Come to **Session 0** — we'll do **one practice roll** together before anything real happens.
 

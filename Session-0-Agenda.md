@@ -14,7 +14,7 @@ Read this before you arrive. Session 0 runs ~2.5 to 3 hours and has a specific s
 
 **Required (about 50 minutes):**
 1. [[Quick Start]] — five minutes.
-2. [[Character Creation Guide]] — build your character.
+2. [[Character Creation Guide]] — build your character (grab your free sheet from [[Official Resources|Official-Resources]]).
 
 **Optional, whenever you're curious:** [[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]]
 

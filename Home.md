@@ -53,7 +53,7 @@ You will be in the middle of the score before you've finished planning. That's b
 
 1. **Read the [[Quick Start]]** — 5 minutes.
 2. **Build your character** with the [[Character Creation Guide]].
-3. **Send the GM your character details** — the [[Before Session 0|Before-Session-0]] checklist has the exact list.
+3. **Send the GM your character details** — the [[Before Session 0|Before-Session-0]] checklist has the exact list. *(Free playbook sheets: [[Official Resources|Official-Resources]].)*
 
 That's it. Everything else is optional reference you can skim whenever you're curious: [[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Known Contacts]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]] · [[Session 0 Agenda]].
 
@@ -74,6 +74,7 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 - [[Known Contacts]] — The people your crew has worked with for two years
 
 ### The Rules
+- [[Official Resources|Official-Resources]] — **free playbook sheets** and the official rules
 - [[Glossary]] — Plain-English definitions
 - [[FAQ]] — Questions a first-timer would ask
 - [[Rules and Mechanics]] — How the system works, including all 12 actions

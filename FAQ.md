@@ -7,7 +7,7 @@ No. Read the [[Quick Start]] (5 minutes). The GM and the Co-GM explain each mech
 There's no hit points, no initiative, and the GM never rolls. Most rolls give you *both* what you wanted and a cost. You can **flash back** to planning instead of planning in advance.
 
 **Where do I get my playbook sheet?**
-Ask the GM. If you can't get it tonight, no problem — choose your playbook, Vice and Heirloom, and we'll pick your special ability and Friend/Rival at Session 0 in about two minutes.
+Free PDFs for all seven playbooks are on [[Official Resources|Official-Resources]]. If you can't open one tonight, no problem — choose your playbook, Vice and Heirloom, and we'll pick your special ability and Friend/Rival at Session 0 in about two minutes.
 
 **How do we do a heist without planning it first?**
 We pick a quick approach ("we walk in as health inspectors") and make one *engagement roll* that drops us already inside. When you hit a snag, you can spend 0–2 Stress to **flash back**: "Actually, I bribed the night guard yesterday."

@@ -19,7 +19,7 @@
    8. Your answer to **one question** (the Guide gives you three to choose from)
 
 ## Need your playbook sheet?
-Ask the GM for it. **No sheet yet? Come anyway** — we'll pick your special ability and your Friend/Rival at Session 0 in two minutes.
+**Free PDFs for all seven playbooks: [[Official Resources|Official-Resources]].** *(Ignore the sheet's heritage list and friend names — they're for a different city.)* **No sheet yet? Come anyway** — we'll pick your special ability and your Friend/Rival at Session 0 in two minutes.
 
 ## Not stuck? Skip ahead
 - **Not sure about your dots?** Take the playbook's suggestions. We'll fix it at the table.
@@ -27,7 +27,7 @@ Ask the GM for it. **No sheet yet? Come anyway** — we'll pick your special abi
 - **Don't have an idea for the Heirloom?** A watch, a photograph, a coat, a key. Pick the first thing that comes to mind.
 
 ## Optional, whenever you're curious
-[[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Known Contacts]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]]
+[[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Known Contacts]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]] · [[Official Resources|Official-Resources]]
 
 ## What happens at Session 0
 Read [[Session 0 Agenda]] if you'd like to know. The short version: we introduce our characters, we look at the bookshop, we do **one silly practice roll**, and nothing bad happens to anyone.

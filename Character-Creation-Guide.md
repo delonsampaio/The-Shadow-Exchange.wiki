@@ -30,7 +30,7 @@ Your playbook is your class. It gives you starting action dots, a list of specia
 
 **Every playbook starts with 3 dots already filled in:** Cutter — Skirmish 2, Command 1 · Hound — Hunt 2, Survey 1 · Leech — Tinker 2, Wreck 1 · Lurk — Prowl 2, Finesse 1 · Slide — Sway 2, Consort 1 · Spider — Consort 2, Study 1 · Whisper — Attune 2, Study 1. *(Check against your playbook sheet if you have one.)*
 
-> **No playbook sheet yet?** Ask the GM for yours. If you can't get it tonight, that's fine — pick your playbook, your Vice and your Heirloom, and **we'll choose your special ability and your Friend/Rival at Session 0 in two minutes.**
+> **Get your playbook sheet (free PDF):** see [[Official Resources|Official-Resources]] — one link per playbook. **Can't open it tonight?** No problem: pick your playbook, your Vice and your Heirloom, and **we'll choose your special ability and your Friend/Rival at Session 0 in two minutes.**
 
 **For a first-time Blades table:** at least one Spider or Slide. Both have abilities that engage the crew's world politically and socially rather than just through dice. If everyone picks Cutters, the campaign will fight a lot and miss a lot.
 
@@ -42,7 +42,7 @@ If you're not sure what to pick, ask the GM. He knows what the rest of the table
 
 - **Name & alias** — what you're called, and what you call yourself on the job.
 - **Look** — three details. Reach for weather, posture, and a tell. ("Damp wool coat. Stooped. Never makes eye contact when answering directly.") Less is more.
-- **Heritage** — where you're from. The campaign is a modern hidden-supernatural city. Pick a place that grounds your character.
+- **Heritage** — where you're from. The campaign is a modern hidden-supernatural city. Pick a place that grounds your character. *(Ignore the heritage list printed on the official sheet — it's for a different city.)*
 - **Background** — what you did before you found out monsters were real. Pick one of the standard backgrounds (*Academic, Labor, Law, Trade, Military, Noble, Underworld*) and write a one-line specific job. Not "law enforcement" — "forensic accountant for a firm that handled industrial insurance claims."
 - **Vice & Purveyor** — what unhealthy thing you indulge to clear Stress, and the specific person or place who supplies it. Pick a vice you find interesting to *play*, not just one that sounds cool. You'll be returning to this every downtime. Options: *Faith, Gambling, Luxury, Obligation, Pleasure, Stupor, Weird.*
 

@@ -10,6 +10,7 @@
 - [[Known Contacts|Known-Contacts]]
 
 **The Rules**
+- [[Official Resources|Official-Resources]]
 - [[Character Creation|Character-Creation-Guide]]
 - [[Rules and Mechanics|Rules-and-Mechanics]]
 - [[Downtime Guide|Downtime-Guide]]
