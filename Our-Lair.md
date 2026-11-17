@@ -46,7 +46,20 @@ The Suite smells different from the rest of the shop. Colder. Metallic. You have
 
 ### Upstairs and the Wall of Rules
 
-**The Annex** (2nd floor): kitchenette, hot plate, three mismatched armchairs, and a whiteboard of Things We Don't Say. **The Lofts** (3rd floor): three bunks, a clothes line, a footlocker each. On the plaster by the stair, in four hands, **the Wall of Rules**: *1. Nobody says "basement." 2. Cold things go in the cold place. Today. 3. If it hums, it goes in the vault. 4. If it sings, it goes in the vault and you leave. 5. Do not feed Consequence from the evidence. 6. (in red, a fifth hand) Do not trust anything that offers you tea.* Nobody will tell you who wrote Rule 6.
+**The Annex** (2nd floor): kitchenette, hot plate (tea is always on), three mismatched armchairs, and a whiteboard of *Things We Don't Say*.
+
+**The Lofts** (3rd floor): three bunks, a clothes line, a footlocker each — and the shelf where your Cursed Heirloom lives.
+
+On the plaster by the iron stair, in four different hands, is **the Wall of Rules**:
+
+1. Nobody says "basement."
+2. Cold things go in the cold place. *Today.*
+3. If it hums, it goes in the vault.
+4. If it sings, it goes in the vault *and you leave.*
+5. Do not feed Consequence from the evidence.
+6. *(in red ink, a fifth hand)* Do not trust anything that offers you tea.
+
+*Nobody will tell you who wrote Rule 6.*
 
 ---
 
@@ -66,7 +79,7 @@ You also keep what you find. Monster parts, supernatural objects, things the Min
 
 ## The Factions
 
-**The Ministry (Tier V)** — Your license-holder. Bureaucratic, efficient, and not as monolithic as they present themselves. Your direct supervisor is Director Vance. He believes in procedure. He is not your friend. He is not your enemy. He is a process.
+**The Ministry (Tier V)** *(Tier = how big and powerful an organization is, from 0 to V; your crew starts at 0)* — Your license-holder. Bureaucratic, efficient, and not as monolithic as they present themselves. Your direct supervisor is Director Vance. He believes in procedure. He is not your friend. He is not your enemy. He is a process.
 
 **Apex Aegis (Tier IV)** — A private firm that treats the supernatural as a resource extraction opportunity. Better equipment than you. Worse ethics. They are systematically acquiring or starving out every small licensed firm in the city. They have not approached you yet. When they do, it will not be a casual conversation.
 
@@ -79,3 +92,7 @@ You also keep what you find. Monster parts, supernatural objects, things the Min
 - When the GM or Co-GM says "What does the crew do?" — that's your cue. Make a decision, individually or as a group.
 - You can call a **Flashback** at any time to establish something your character prepared before the current scene. It costs Stress. Ask if you're not sure how it works.
 - Your characters have worked in this building for two years. If you want to know whether you'd know something about the lair or its equipment — you would.
+
+---
+
+**Next step →** [[Character Creation Guide]] — build your character

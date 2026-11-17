@@ -7,4 +7,4 @@ This ledger tracks the high-threat supernatural tethers we have secured, destroy
 | *Pending* | *Pending* | *Pending* | *Pending* |
 
 ## Active Crew Concerns
-* *(GM Note: Any active heat, rival firm movements, or Ministry audits will be posted here after sessions).*
+* *(No active entries yet — updated after Session 1.)*

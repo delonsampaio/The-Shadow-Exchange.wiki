@@ -12,13 +12,11 @@ Read this before you arrive. Session 0 runs ~2.5 to 3 hours and has a specific s
 - Your Friend and Rival (names + one sentence each)
 - Your answer to the one question you sent the GM
 
-**Have already read, in order:**
-0. [[Quick Start]] — **five minutes, start here if you've never played Blades**
-1. [[What Kind of Game Is This|What-Kind-of-Game]] — read before building your character concept
-2. [[Our Lair]] — understand where your characters live and work
-3. [[Rules and Mechanics]] — understand the 12 actions before distributing your dots
-4. [[Character Creation Guide]] — build your character
-5. [[Downtime Guide]] — quick look at what happens between scores
+**Required (about 50 minutes):**
+1. [[Quick Start]] — five minutes.
+2. [[Character Creation Guide]] — build your character.
+
+**Optional, whenever you're curious:** [[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]]
 
 If you haven't finished your sheet, come anyway. We can fill in gaps during Beat 2. But the Heirloom, Friend, and Rival are worth having before you walk in.
 

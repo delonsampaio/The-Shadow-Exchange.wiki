@@ -25,7 +25,7 @@ When you do something risky or uncertain, you roll a number of **d6** equal to y
 
 Before every roll, the GM sets two things out loud:
 
-- **Position** — how bad the consequences are if things go wrong: Controlled / Risky / Desperate.
+- **Position** — how bad the consequences are if things go wrong: Controlled / Risky / Desperate. *(Rolling a **Desperate** action marks 1 XP in that action's attribute — win or lose.)*
 - **Effect** — how much you can accomplish if you succeed: Limited / Standard / Great.
 
 You can negotiate these. Saying "I take it slow and careful" might shift from Risky to Controlled but drop your Effect from Standard to Limited. The GM will always tell you before you roll.
@@ -86,6 +86,8 @@ Stress is your resource. Spend it to push yourself harder or absorb consequences
 - **Assist** another PC — +1 die to their roll. Cost: 1 Stress.
 - **Resist a consequence** — roll your relevant attribute (Insight / Prowess / Resolve), spend (6 minus highest die) Stress to reduce or negate the consequence. *Resistance always works.*
 - **Flashback** — establish something you prepared before the scene. Cost: 0 / 1 / 2 Stress depending on how plausible and complex it was.
+
+*(Your **attribute** rating — Insight, Prowess or Resolve — is the number of actions in that column that have at least 1 dot. You roll it for resistance and for your Vice.)*
 
 Max stress: **9.** When you hit 9, you take a **Trauma** and reset to 0.
 
@@ -166,3 +168,7 @@ You don't write out every item before a score. You declare your **Load** before 
 | **Heavy — 6** | 6 items | Slow. Loud. You look like you're going to work. |
 
 During the score, when you need something, you declare you have it and check off a slot. The item was always there — you're deciding now what you brought.
+
+---
+
+**Next step →** [[Downtime Guide]] · [[Glossary]] · [[FAQ]]

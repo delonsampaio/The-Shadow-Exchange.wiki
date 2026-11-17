@@ -47,20 +47,15 @@ You will be in the middle of the score before you've finished planning. That's b
 
 ---
 
-## Before you arrive at Session 0
+## Start here
 
-**Session 0 is when we build the crew together.** Your character should be mostly built before you arrive. We'll introduce everyone at the table, then create the crew as a group.
+**Never played Blades in the Dark? Perfect.** Three steps:
 
-Here's what to do, in order:
+1. **Read the [[Quick Start]]** — 5 minutes.
+2. **Build your character** with the [[Character Creation Guide]].
+3. **Send the GM your character details** — the [[Before Session 0|Before-Session-0]] checklist has the exact list.
 
-0. **New to Blades? Read [[Quick Start]] first** — five minutes. You don't need the long Rules page before Session 0.
-1. **Read [[What Kind of Game Is This|What-Kind-of-Game]]** — tone and atmosphere. Read this before building your character concept.
-2. **Read [[Our Lair]]** — understand who we are, the world we're in, and the firm you've been part of for two years.
-3. **Read [[Known Contacts]]** — the people your crew has worked with for two years.
-4. **Read [[Rules and Mechanics]]** — understand the core system before you distribute your character's action dots.
-5. **Read [[Character Creation Guide]]** — build your character step by step. Send the GM what it asks for.
-6. **Read [[Downtime Guide]]** — a quick look at what happens after scores.
-7. **Read [[Session 0 Agenda]]** — what the session looks like and what to bring.
+That's it. Everything else is optional reference you can skim whenever you're curious: [[What Kind of Game Is This|What-Kind-of-Game]] · [[Our Lair]] · [[Known Contacts]] · [[Rules and Mechanics]] · [[Downtime Guide]] · [[Glossary]] · [[FAQ]] · [[Session 0 Agenda]].
 
 You don't need to know the rules cold. The GM (and the AI Co-GM running sessions with us) will explain every mechanic the first time it comes up. What you need to know is your character and your vice.
 
@@ -69,6 +64,7 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 ## Navigation
 
 ### Before Session 0
+- [[Before Session 0|Before-Session-0]] — **the checklist**
 - [[Quick Start]] — **start here** (5 minutes; no prior Blades knowledge needed)
 - [[What Kind of Game Is This|What-Kind-of-Game]] — Tone, atmosphere, and what kind of character fits this world
 - [[Session 0 Agenda]] — What happens at Session 0 and what to bring
@@ -78,6 +74,8 @@ You don't need to know the rules cold. The GM (and the AI Co-GM running sessions
 - [[Known Contacts]] — The people your crew has worked with for two years
 
 ### The Rules
+- [[Glossary]] — Plain-English definitions
+- [[FAQ]] — Questions a first-timer would ask
 - [[Rules and Mechanics]] — How the system works, including all 12 actions
 - [[Character Creation Guide]] — Step-by-step character building
 - [[Downtime Guide]] — What happens between scores

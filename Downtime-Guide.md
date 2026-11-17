@@ -39,7 +39,7 @@ Seek out a physicker (a medic or healer) to begin clearing Harm. Roll the releva
 *You need this if you took Level 2 or 3 Harm during the score. Level 1 Harm can sometimes clear on its own.*
 
 ### Reduce Heat
-The crew generates Heat from how visible their operations are. Roll to lower the crew's Heat — cover your tracks, destroy evidence, bribe the right people, disappear from the right records.
+*(**Heat** is how much attention the crew has drawn; high Heat can trigger an **Entanglement** — an unwanted consequence of a job.)* The crew generates Heat from how visible their operations are. Roll to lower the crew's Heat — cover your tracks, destroy evidence, bribe the right people, disappear from the right records.
 
 *Worth doing when Heat is climbing. At high Heat, the Entanglement table starts producing real problems.*
 
@@ -65,3 +65,7 @@ If the crew's Heat is high enough after a score, roll for an Entanglement — an
 ## A note on Vice
 
 Your character's Vice is not a character flaw to be optimized away. It is the thing your character reaches for when the work gets to be too much. Play the Vice scene. Give it texture. The campaign earns its weight in those scenes as much as in the scores.
+
+---
+
+**Next step →** [[Glossary]] · [[FAQ]]

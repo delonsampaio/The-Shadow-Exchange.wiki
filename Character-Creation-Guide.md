@@ -1,6 +1,6 @@
 # Character Creation Guide
 
-Before this page, read [[Quick Start]] (5 minutes), then [[What Kind of Game Is This|What-Kind-of-Game]] and [[Our Lair]]. [[Rules and Mechanics]] is the longer reference for the 12 actions — skim it when you're choosing dots. You need to know the tone and the 12 actions before you build your character.
+**Read the [[Quick Start]] first (5 minutes) — it has the dice rule and all 12 actions on one screen. That's all you need.** Everything else ([[What Kind of Game Is This|What-Kind-of-Game]], [[Our Lair]], [[Rules and Mechanics]]) is optional reference if you get curious.
 
 Build your character before Session 0. Send the GM what this guide asks for. We'll introduce everyone at the table and build the crew together.
 
@@ -21,12 +21,16 @@ Your playbook is your class. It gives you starting action dots, a list of specia
 | Playbook | D&D analogue | Best for someone who wants to… |
 |---|---|---|
 | **Hound** | Ranger | Track targets, shoot precisely, operate tactically. |
-| **Whisper** | Warlock / Wizard | Interact directly with the supernatural — Resonance, entities, occult objects. |
+| **Whisper** | Warlock / Wizard | Interact directly with the supernatural — Resonance (the faint signature supernatural things give off), entities, occult objects. |
 | **Cutter** | Fighter / Barbarian | Be the physical threat in the room. *Note: Blades isn't HP attrition — pick Cutter because you like being the danger, not because you want to tank.* |
 | **Lurk** | Rogue | Move unseen, bypass security, attack from hiding. |
 | **Slide** | Bard / Face | Lie convincingly, manipulate officials, work social angles. |
 | **Spider** | Mastermind / Inquisitive | Plan, read people, run schemes from a step back. **Strong choice for one player at the table — Spiders give the crew structure.** |
-| **Leech** | Artificer | Tinker with gear, handle extractions and field surgery, improvise technical solutions. **Excellent fit for the Containment Suite.** |
+| **Leech** | Artificer | Tinker with gear, handle extractions and field surgery, improvise technical solutions. **Excellent fit for the Containment Suite** (the crew's hidden lab behind the bookshop). |
+
+**Every playbook starts with 3 dots already filled in:** Cutter — Skirmish 2, Command 1 · Hound — Hunt 2, Survey 1 · Leech — Tinker 2, Wreck 1 · Lurk — Prowl 2, Finesse 1 · Slide — Sway 2, Consort 1 · Spider — Consort 2, Study 1 · Whisper — Attune 2, Study 1. *(Check against your playbook sheet if you have one.)*
+
+> **No playbook sheet yet?** Ask the GM for yours. If you can't get it tonight, that's fine — pick your playbook, your Vice and your Heirloom, and **we'll choose your special ability and your Friend/Rival at Session 0 in two minutes.**
 
 **For a first-time Blades table:** at least one Spider or Slide. Both have abilities that engage the crew's world politically and socially rather than just through dice. If everyone picks Cutters, the campaign will fight a lot and miss a lot.
 
@@ -39,26 +43,27 @@ If you're not sure what to pick, ask the GM. He knows what the rest of the table
 - **Name & alias** — what you're called, and what you call yourself on the job.
 - **Look** — three details. Reach for weather, posture, and a tell. ("Damp wool coat. Stooped. Never makes eye contact when answering directly.") Less is more.
 - **Heritage** — where you're from. The campaign is a modern hidden-supernatural city. Pick a place that grounds your character.
-- **Background** — what you did before you found out monsters were real. Pick one of the standard backgrounds (*Academic, Labor, Law, Trade, Military, Underworld*) and write a one-line specific job. Not "law enforcement" — "forensic accountant for a firm that handled industrial insurance claims."
+- **Background** — what you did before you found out monsters were real. Pick one of the standard backgrounds (*Academic, Labor, Law, Trade, Military, Noble, Underworld*) and write a one-line specific job. Not "law enforcement" — "forensic accountant for a firm that handled industrial insurance claims."
 - **Vice & Purveyor** — what unhealthy thing you indulge to clear Stress, and the specific person or place who supplies it. Pick a vice you find interesting to *play*, not just one that sounds cool. You'll be returning to this every downtime. Options: *Faith, Gambling, Luxury, Obligation, Pleasure, Stupor, Weird.*
 
 ---
 
-## Step 3 — Action ratings
+## Step 3 — Action ratings (your skills)
 
-You have three **attributes** (Insight, Prowess, Resolve), each containing four **actions** — twelve total. Your dots in each action determine how many dice you roll.
+You have three **attributes** (Insight, Prowess, Resolve), each containing four **actions** — twelve skills total. Your **dots** in an action are how many six-sided dice you roll for that skill.
 
-**Distribution:**
-- Start with the **starting dots printed on your playbook sheet** (about 3).
-- Then distribute **4 more dots** across any actions you choose.
-- **Maximum of 2 dots in any single action at character creation.**
-- *Advice:* spread so each attribute (Insight / Prowess / Resolve) has at least one dot.
+**How to place your 7 dots:**
+1. **Your playbook starts with 3 dots already filled in** (see the table below Step 1).
+2. **Add 4 more dots:** *one* in an action that reflects your **heritage**, *one* in an action that reflects your **background**, and *two* anywhere you like.
+3. **Maximum 2 dots in any single action** at the start.
+
+**How attribute dice work (important!):** when you **resist** a consequence or roll your **Vice** to clear Stress, you roll an *attribute* — and your attribute rating is **how many actions in that column have at least 1 dot** (0 to 4), **not** the total number of dots. Two actions at 1 dot = **2** attribute dice; one action at 2 dots = only **1**. So **spread your dots out** and put **at least one in each column** (Insight / Prowess / Resolve).
 
 **Practical advice for ex-D&D players:**
 
 - Don't optimize for one big number. Blades rewards *breadth* more than *spike*. A 1-dot action still rolls one die.
-- Cover all three attributes. Your attribute total affects resistance rolls — and resistance is what keeps you in the game.
-- Look at [[Rules and Mechanics]] for what each action covers before you decide where your dots go.
+- Cover all three attributes (see "How attribute dice work" above). Resistance rolls are what keep you in the game.
+- Not sure what an action covers? The [[Quick Start]] lists all 12 in one line each; [[Rules and Mechanics]] has the long version.
 
 ---
 
@@ -118,8 +123,8 @@ Your answer becomes part of how the GM weights what happens to your character sp
 ## What to send the GM before Session 0
 
 1. Your playbook choice.
-2. Name, look (three details), background (one specific line).
-3. Your action dot distribution.
+2. Name (and alias), look (three details), heritage and background (one specific line), and your **Vice + Purveyor**.
+3. Your action dot distribution (if you don't have your sheet, just say which actions you'd put your 4 extra dots in).
 4. Your starting special ability.
 5. Close Friend — name + one sentence.
 6. Rival — name + one sentence.
@@ -137,3 +142,8 @@ That's enough. Everything else, we figure out at the table.
 **You don't need to know the rules cold.** The GM and the AI Co-GM running sessions will explain every mechanic the first time it appears, in terms that make sense if you're coming from D&D. Your job is to know your character and make decisions that feel right for them.
 
 **Ask questions.** Blades is full of small mechanics that look strange until they click. Ask before the session, ask during — there are no wrong questions.
+
+---
+
+**Next step →** [[Before Session 0|Before-Session-0]] — your checklist
+
